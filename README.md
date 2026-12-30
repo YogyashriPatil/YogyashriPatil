@@ -1,102 +1,87 @@
-# <h1 align="center">
+# Hi there, I'm Yogyashri Patil! 👋
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=3CB371&center=true&width=435&lines=Yogyashri+Patil" alt="Typing SVG" />
-</h1>
+### Software Developer | DevOps Enthusiast | Open Source Contributor
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Developer-Passionate-green?style=flat-square&logo=github" alt="Developer Badge" />
-  <img src="https://img.shields.io/badge/Focus-GenAI%20%26%20MERN-orange?style=flat-square&logo=react" alt="Focus Badge" />
-  <img src="https://img.shields.io/badge/Tech%20Stack-MERN%20%26%20AI-blue?style=flat-square&logo=node.js" alt="Tech Stack Badge" />
-</p>
+Building scalable applications, exploring cloud technologies,
+and contributing to open source. 🚀
 
----
+## 👩‍💻 About Me
 
-### 👋 Hi, I’m **@YogyashriPatil**
+- 🎓 Final-year B.Tech Computer Engineering student.
+- 💼 Software Developer Intern at Nation Innovation.
+- 🔭 Currently building **CloudHire**.
+- 🌱 Learning DevOps, Kubernetes, AWS, and System Design.
+- 🐧 Linux enthusiast and Ubuntu user.
+- 🤝 Active open-source contributor.
+- 🏆 State-level Blind Coding Champion.
+- 💡 Passionate about solving real-world problems through technology.
 
-I’m a **MERN Stack Developer**, **GenAI Developer**, and **Full-Stack Engineer** passionate about building intelligent, efficient, and scalable applications.
+## 🛠️ Tech Stack
 
-With expertise in **full-stack development**, **machine learning**, and **Generative AI**, I specialize in creating web applications that blend functionality with innovation.
+### Programming Languages
 
-When not coding, I’m likely riding my bike 🚴 or discovering new music 🎶.
+![Languages](https://skillicons.dev/icons?i=java,python,cpp,js,ts,c)
 
----
+### Frontend Development
 
-### 🌱 I’m currently learning:
+![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap)
 
-* Advanced MERN Stack Techniques
-* Advanced Algorithms
-* GenAI Development with **LangChain**, **Hugging Face**, and **Google AI APIs**
-* Cloud Computing
+### Backend Development
 
----
+![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi)
 
-### 💬 Ask me about:
+### Databases
 
-* **MERN Stack:** MongoDB, Express.js, React.js, Node.js
-* **GenAI Tools:** GPT APIs, LangChain, Hugging Face, Stable Diffusion
-* **Programming Languages:** Python, JavaScript, C++, Java
-* **Frameworks & Libraries:** React, Django, Android, TensorFlow
-* **Databases:** MySQL, PostgreSQL, MongoDB
-* **Cloud Services:** AWS, Google Cloud
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase)
 
----
+### DevOps & Cloud
 
-### 💪 Skills:
+![DevOps](https://skillicons.dev/icons?i=linux,ubuntu,docker,aws,git,github)
 
-#### Full Stack Development:
+### Tools & Technologies
 
-* **Frontend:** React.js, HTML, CSS, TailwindCSS
-* **Backend:** Node.js, Express.js
-* **Database:** MongoDB, MySQL, PostgreSQL
+![Tools](https://skillicons.dev/icons?i=vscode,idea,postman,figma,vercel)
 
-#### GenAI Expertise:
+## 🚀 Featured Projects
 
-* **Frameworks:** LangChain, Hugging Face
-* **APIs:** OpenAI GPT APIs, Google Generative AI
-* **Skills:** Prompt Engineering, NLP, and Generative Model Integration
+| Project | Description |
+|---------|-------------|
+| CloudHire | Modern recruitment and job management platform |
+| TerraWatch | AI-powered land encroachment detection using GIS |
+| FruitSense | AI and IoT-based fruit quality detection |
+| RideWise | Ride booking and demand prediction platform |
+| VibeChat | Real-time MERN stack chat application |
 
-#### Other Tools:
+## 🎯 Current Focus
 
-* Git, Docker, VS Code
+- Full-Stack Software Development
+- DevOps and Cloud Engineering
+- Open Source Contributions
+- Data Structures and Algorithms
+- System Design
 
----
+## 📊 GitHub Statistics
 
-### 💞️ I’m looking to collaborate on:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YogyashriPatil&show_icons=true&theme=tokyonight)
 
-Efficient and innovative projects in:
+![GitHub Streak](https://streak-stats.demolab.com?user=YogyashriPatil&theme=tokyonight)
 
-* MERN Stack Web Applications
-* Generative AI and NLP
-* Scalable backend systems for intelligent apps
-  Let’s innovate together and build transformative solutions! 🌟
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YogyashriPatil&layout=compact&theme=tokyonight)
 
----
+## 🌐 Connect With Me
 
-### 🚀 My GitHub Stats:
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yogyashri.vercel.app/)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=YogyashriPatil&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
+[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YogyashriP)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YogyashriPatil&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YogyashriPatil&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
-
-### 📫 Contact Me:
-
-<p>
-  <a href="mailto:yogyashripatil20@gmail.com"><img src="https://img.shields.io/badge/Email-yogyashripatil20%40gmail.com-red?style=flat-square&logo=gmail"></a>
-  <a href="https://www.linkedin.com/in/yogyashri-patil-3431a927b/"><img src="https://img.shields.io/badge/LinkedIn-Yogyashri%20Patil-blue?style=flat-square&logo=linkedin"></a>
-  <a href="https://github.com/YogyashriPatil/"><img src="https://img.shields.io/badge/GitHub-YogyashriPatil-black?style=flat-square&logo=github"></a>
-  <a href="https://twitter.com/YogyashriP"><img src="https://img.shields.io/badge/Twitter-YogyashriPatil-1DA1F2?style=flat-square&logo=twitter" alt="Twitter"></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YogyashriPatil)
 
 ---
 
-### ⚡ Fun fact:
+<div align="center">
 
-I combine the best of both worlds—**MERN stack’s scalability** and **Generative AI’s creativity**—to craft unique solutions. Let’s make innovation happen! 🚀
+### Building. Learning. Contributing. Deploying. Repeating. 🚀
+
+![Profile Views](https://komarev.com/ghpvc/?username=YogyashriPatil&color=blueviolet&style=flat-square)
+
+</div>
